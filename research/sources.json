@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "与志多 北新地 日本料理",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "18:00-23:00",
+      "火曜日の営業時間": "18:00-23:00",
+      "水曜日の営業時間": "18:00-23:00",
+      "木曜日の営業時間": "18:00-23:00",
+      "金曜日の営業時間": "18:00-23:00",
+      "土曜日の営業時間": "18:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=7481779941026293976"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7481779941026293976",
+    "https://www.kitashinchi-yoshida.jp/",
+    "https://www.tablecheck.com/ja/kitashinchi-yoshida"
+  ],
+  "photoSource": {
+    "folder": "1UKYTlLO9ZtEVFIrO-PUDfaHCIqKfXULL",
+    "hero": {
+      "driveId": "1B2Gf8YnuBUJgAXT1kcrD2SrSzUFI1wSD",
+      "title": "LINE_ALBUM_与志多_260615_4.jpg",
+      "width": 1050,
+      "height": 1400
+    },
+    "detail": {
+      "driveId": "1HZkRdyW_tU5wfSGExYDkSapGHol1rytW",
+      "title": "LINE_ALBUM_与志多_260615_3.jpg",
+      "width": 1158,
+      "height": 1155
+    }
+  },
+  "omissions": [
+    "公式の全13席と『一日限定3組6名』は運用上の受入人数とみられるため、一日受入制限の数値は掲載せず完全予約制のみ採用。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
